@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step Up – Каталог</title>
+    <link rel="stylesheet" href="catalog.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            background: #000;
+            padding: 15px;
+            text-align: center;
+            color: white;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            width: 280px;
+            height: 400px; /* Фиксированная высота */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+        .product:hover {
+            transform: scale(1.05);
+        }
+        .product img {
+            width: 100%;
+            height: 200px; /* Фиксированная высота картинок */
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        h3 {
+            color: #333;
+            margin: 10px 0;
+        }
+        p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        span {
+            font-weight: bold;
+            color: #d32f2f;
+            display: block;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Каталог</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contact.html">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="products">
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=a1adacf081b826a1e96770109bf095fe60b82777-5906867-images-thumbs&n=13" alt="Puma">
+        <h3>Puma</h3>
+        <p>Комфорт и стиль для повседневной носки. Легкие, удобные и дышащие.</p>
+        <span>Цена: 20 000₸</span>
+    </div>
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=c6f049f4f6358143d3e7024a40606acc370ea24b-5250377-images-thumbs&n=13" alt="New Balance">
+        <h3>New Balance</h3>
+        <p>Отличная амортизация и поддержка стопы. Идеально для спорта и прогулок.</p>
+        <span>Цена: 25 000₸</span>
+    </div>
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=f64aa80210fab3b1e04da6a5d64ca2bae6a7ae17-5229051-images-thumbs&n=13" alt="Gucci">
+        <h3>Gucci</h3>
+        <p>Роскошный дизайн и премиальные материалы. Сделай свой стиль ярче.</p>
+        <span>Цена: 50 000₸</span>
+    </div>
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=52515f2955e16f6d8e24754fb59083c8ad9673b9-3604909-images-thumbs&n=13" alt="Jordan">
+        <h3>Jordan</h3>
+        <p>Легендарные баскетбольные кроссовки с прочной подошвой и высокой посадкой.</p>
+        <span>Цена: 40 000₸</span>
+    </div>
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=f9272c2f234d1760bf34134ae19b677d56fd4d4d-4766550-images-thumbs&n=13" alt="Adidas">
+        <h3>Adidas</h3>
+        <p>Классический силуэт и проверенное качество. Легкость и долговечность.</p>
+        <span>Цена: 22 000₸</span>
+    </div>
+    <div class="product">
+        <img src="https://avatars.mds.yandex.net/i?id=0831b1cf2335e24184f0a2403580099f5d3cd4f1-5251286-images-thumbs&n=13" alt="Nike">
+        <h3>Nike</h3>
+        <p>Высокотехнологичные материалы и стильный дизайн. Подходит для спорта и улицы.</p>
+        <span>Цена: 30 000₸</span>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Step Up. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
